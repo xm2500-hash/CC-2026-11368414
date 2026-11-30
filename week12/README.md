@@ -1,5 +1,8 @@
 # template
 
+The pet is based on photos of my own cat. When the camera recognizes different real-life objects, the cat shows different reactions.
+If it sees an orange, it reacts negatively. If it sees a cat treat, it becomes happy. If it sees me, it gets excited.
+This project combines machine learning, personal photography, and emotional interaction to create a playful and intimate experience.
 ---
 
 This is a README file that can be used to describe and document your assignment.
