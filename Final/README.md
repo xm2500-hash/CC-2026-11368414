@@ -15,9 +15,9 @@ This project combines various techniques I learned throughout the Creative Codin
 Concept & Inspiration
 The gameplay was inspired by Fruit Ninja, particularly its simple and intuitive interaction. I have always loved the night sky, stars, and dreamy aesthetics, so I decided to combine these elements to create a game where players can catch and collect stars using hand gestures.
 Reflection
-Through this project, I learned how to combine different creative coding techniques into a complete interactive game. The biggest challenge was making the hand gesture recognition stable, especially when grabbing and releasing stars. I spent a lot of time testing, debugging, and adjusting the code to improve the interaction.
+Through this project, I learned how to combine different creative coding techniques into a complete interactive game. The biggest challenge was making the hand gesture recognition stable, especially when grabbing and releasing stars. I spent a lot of time testing the code to improve the interaction.
 
-I also learned how music, sound effects, and visual feedback can influence the overall gaming experience. Although there is still room for improvement, I am happy that I was able to turn my initial idea into a playable game. This project also made me more interested in interactive design and game development.
+I also learned how music, and visual feedback can influence the overall gaming experience. Although there is still room for improvement, I am happy that I was able to turn my initial idea into a playable game. This project also made me more interested in interactive design and game development.
 
 Markdown Cheatsheet (from [https://www.markdownguide.org/cheat-sheet/](https://www.markdownguide.org/cheat-sheet/)):
 
