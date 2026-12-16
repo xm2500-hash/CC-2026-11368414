@@ -1,5 +1,6 @@
 # template
-
+Interactive Bubble Tea
+For this project, I created an interactive bubble tea using p5.js and ml5 HandPose. I first drew the bubble tea using basic shapes, including the cup, straw, liquid, and tapioca pearls. Then, I used HandPose to track the positions of my thumb and index finger. Users can move the cup by moving their hands and control the liquid level by opening or pinching their fingers. I also used the lerp() function to make the movement and liquid level changes smoother.
 ---
 
 This is a README file that can be used to describe and document your assignment.
